@@ -1,0 +1,6 @@
+import java.util.regex.*;
+public class UseCase11 {
+    public static void main(String[] args) {
+        System.out.println(Pattern.matches("^TRN\\d{3}$","TRN001"));
+    }
+}
